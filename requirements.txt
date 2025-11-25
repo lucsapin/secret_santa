@@ -1,0 +1,4 @@
+# Requirements for Secret Santa project
+PyYAML>=6.0
+python-dotenv>=1.0.0
+smtplib2>=1.0.0

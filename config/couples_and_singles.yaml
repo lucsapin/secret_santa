@@ -1,0 +1,26 @@
+event_name: "Couples and singles"
+
+participants:
+  - name: "Alice"
+    email: "alice@example.com"
+    group: "couple_A"
+
+  - name: "Bob"
+    email: "bob@example.com"
+    group: "couple_A"
+
+  - name: "Luc"
+    email: "unknown"
+    group: "single"
+
+  - name: "Emma"
+    email: "unknown"
+    group: ""
+
+  - name: "Tom"
+    email: "unknown"
+    # missing group
+
+rules:
+  disallow_same_group: true
+  forbidden_pairs: []

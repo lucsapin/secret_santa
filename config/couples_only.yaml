@@ -1,0 +1,14 @@
+event_name: "Couples Only"
+
+participants:
+  - name: "Alice"
+    email: "unknown"
+    group: "couple_A"
+
+  - name: "Bob"
+    email: "unknown"
+    group: "couple_A"
+
+rules:
+  disallow_same_group: true
+  forbidden_pairs: []
