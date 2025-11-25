@@ -1,6 +1,6 @@
 # Ignore config files with sensitive data
-config/email_config.yaml
-config/event.yaml
+config/specific
+.env
 
 # Ignore Python cache
 __pycache__/
@@ -8,9 +8,6 @@ __pycache__/
 
 # Ignore pytest cache
 .pytest_cache/
-
-# Ignore environment files
-.env
 
 # Ignore other system files
 .DS_Store

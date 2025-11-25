@@ -1,0 +1,42 @@
+event_name: "Noel 2025"
+
+participants:
+  - name: "Jean-mi"
+    email: "jms69007@gmail.com"
+    group: "parents_sapin"
+
+  - name: "Caro"
+    email: "caroline.sapin@gmail.com"
+    group: "parents_sapin"
+
+  - name: "Luc"
+    email: "luc.sapin@gmail.com"
+    group: "sapin_poigniez"
+
+  - name: "Laura"
+    email: "laura.poigniez@gmail.com"
+    group: "sapin_poigniez"
+
+  - name: "Antoine"
+    email: "antoinesapin0904@gmail.com"
+    group: ""
+
+  - name: "Paul"
+    email: "pm.sapin@gmail.com"
+    group: "sapin_gonnet"
+
+  - name: "Cecile"
+    email: "gonnet.c@gmail.com"
+    group: "sapin_gonnet"
+  
+  - name: "Benoit"
+    email: "sapinbenoit@gmail.com"
+    group: ""
+
+  - name: "Pat"
+    email: "patricia.dupont.fauville@gmail.com"
+    group: ""
+
+rules:
+  forbidden_pairs: []
+  disallow_same_group: true

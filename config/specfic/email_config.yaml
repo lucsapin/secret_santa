@@ -1,0 +1,14 @@
+event_name: "Noel 2025"
+
+participants:
+  - name: "Luc"
+    email: "luc.sapin@gmail.com"
+    group: "sapin_poigniez"
+
+  - name: "Laura"
+    email: "laura.poigniez@gmail.com"
+    group: "sapin_poigniez"
+
+rules:
+  forbidden_pairs: []
+  disallow_same_group: false

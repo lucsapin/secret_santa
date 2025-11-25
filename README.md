@@ -1,18 +1,21 @@
 # Welcome to the Secret Santa project
 
+Repository layout:
+
+```text
 secret_santa/
-│
 ├── config/
-│   └── event.yaml
-│
-├── secret_santa/
-│   ├── __init__.py
-│   ├── config_loader.py
-│   ├── pairing.py
-│   ├── emailer.py
-│   └── main.py
-│
+│   ├── specific/
+│   ├── couples_and_singles.yaml
+│   └── couples_only.yaml
+├── src/
+│   └── secret_santa.py
+├── tests/
+├── CHANGELOG.md
+├── README.md
+├── CHANGELOG.md
 └── requirements.txt
+```
 
 
 ## Usage
@@ -50,3 +53,4 @@ python3 path/to/secret_santa.py [--dry-run] <config_file>
   - EMAIL_USER="your@email.address"
   - EMAIL_PASSWORD="your password"
   Ask your favorite AI agent or web browser to get information on this.
+- add your specific config files in config/specific so that it's not shared in the remote repo.
